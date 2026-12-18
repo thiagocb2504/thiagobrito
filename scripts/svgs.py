@@ -117,6 +117,12 @@ PROJETOS = [
         "chips": ["Java 21", "Spring Boot", "React", "Design Patterns"],
     },
     {
+        "arquivo": "ponto-eletronico", "titulo": "Ponto Eletrônico", "linguagem": ("Java · TypeScript", "#b07219"),
+        "status": "demo no ar",
+        "descricao": "Ponto multiempresa com login facial no navegador, painel do RH e arquivos da Portaria 671. Spring Boot, PostgreSQL e React.",
+        "chips": ["Spring Boot", "PostgreSQL", "React", "LGPD"],
+    },
+    {
         "arquivo": "portfolio", "titulo": "Portfólio", "linguagem": ("JavaScript", "#f1e05a"),
         "status": "no ar",
         "descricao": "Site pessoal sem framework e sem build: nome elétrico em WebGL, crachá 3D com física e versão em inglês gerada por script.",
@@ -125,8 +131,14 @@ PROJETOS = [
     {
         "arquivo": "doces-da-manu", "titulo": "Doces da Manu", "linguagem": ("TypeScript", "#3178c6"),
         "status": "no ar",
-        "descricao": "Site de uma confeitaria com testes unitários e de ponta a ponta, imagens otimizadas e deploy automático no GitHub Pages.",
-        "chips": ["Next.js", "React", "Vitest", "Playwright"],
+        "descricao": "Site de uma confeitaria refeito em 3D: a câmera passeia pela barraca com a rolagem, do pôr do sol à noite de São João.",
+        "chips": ["Next.js", "React Three Fiber", "Blender", "Playwright"],
+    },
+    {
+        "arquivo": "perfumai", "titulo": "Perfumaí", "linguagem": ("JavaScript", "#f1e05a"),
+        "status": "no ar",
+        "descricao": "Perfumaria de nicho em 3D: 11 frascos modelados por código no Blender e uma borrifada em partículas que segue a rolagem.",
+        "chips": ["React", "Three.js", "Blender", "GSAP"],
     },
     {
         "arquivo": "vini-vinhos", "titulo": "Vini Vinhos", "linguagem": ("JavaScript", "#f1e05a"),

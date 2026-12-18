@@ -33,16 +33,19 @@
 
 <p align="center">
   <a href="https://github.com/thiagocb2504/sistema-pagamentos-design-patterns"><img src="assets/cards/pagamentos.svg" alt="Sistema de Pagamentos" width="49%" /></a>
+  <a href="https://github.com/thiagocb2504/ponto-eletronico"><img src="assets/cards/ponto-eletronico.svg" alt="Ponto Eletrônico" width="49%" /></a>
   <a href="https://github.com/thiagocb2504/portfolio-thiago"><img src="assets/cards/portfolio.svg" alt="Portfólio" width="49%" /></a>
-  <a href="https://github.com/thiagocb2504/doces-da-manu"><img src="assets/cards/doces-da-manu.svg" alt="Doces da Manu" width="49%" /></a>
+  <a href="https://github.com/thiagocb2504/doces-da-manu-3d"><img src="assets/cards/doces-da-manu.svg" alt="Doces da Manu" width="49%" /></a>
+  <a href="https://github.com/thiagocb2504/perfumaria-3d"><img src="assets/cards/perfumai.svg" alt="Perfumaí" width="49%" /></a>
   <a href="https://vinivinhos.com.br/"><img src="assets/cards/vini-vinhos.svg" alt="Vini Vinhos" width="49%" /></a>
   <a href="https://github.com/thiagocb2504/cadastro-usuario"><img src="assets/cards/cadastro-usuario.svg" alt="Cadastro de Usuário" width="49%" /></a>
   <a href="https://github.com/thiagocb2504/calculadoraMAC"><img src="assets/cards/calculadora.svg" alt="Calculadora MAC" width="49%" /></a>
 </p>
 
 <details>
-<summary><b>Mais projetos em Java</b></summary>
+<summary><b>Mais projetos</b></summary>
 
+- **[Doces da Manu (2D)](https://github.com/thiagocb2504/doces-da-manu)**: a primeira versão do site da confeitaria, em Next.js com testes em Vitest e Playwright
 - **[Cifra de César](https://github.com/thiagocb2504/projeto-cifra-cesar)**: descobre a chave de uma mensagem cifrada e decodifica, com interface em Swing
 - **[Campo Minado (Swing)](https://github.com/thiagocb2504/campo-minado-swing)** e **[Campo Minado (console)](https://github.com/thiagocb2504/campo-minado-console)**: o mesmo modelo orientado a objetos, primeiro no terminal e depois com interface gráfica
 
