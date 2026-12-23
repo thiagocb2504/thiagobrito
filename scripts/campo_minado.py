@@ -21,7 +21,7 @@ from urllib.parse import quote
 
 RAIZ = Path(__file__).resolve().parent.parent
 ESTADO = RAIZ / "campo-minado" / "estado.json"
-README = RAIZ / "README.md"
+README = RAIZ / "campo-minado" / "README.md"
 RESPOSTA = RAIZ / "campo-minado" / "resposta.md"
 
 REPO = "thiagocb2504/thiagocb2504"
@@ -94,7 +94,7 @@ def nome_casa(l: int, c: int) -> str:
 def jogar(titulo: str, usuario: str) -> str:
     m = JOGADA.match(titulo or "")
     if not m or not LOGIN.match(usuario or ""):
-        return ("Não entendi essa jogada. 🤔\n\nVolte ao [meu perfil](https://github.com/thiagocb2504) "
+        return ("Não entendi essa jogada. 🤔\n\nVolte ao [tabuleiro](https://github.com/thiagocb2504/thiagocb2504/tree/main/campo-minado) "
                 "e clique numa casa do tabuleiro do Campo Minado.")
 
     c, l = LETRAS.index(m.group(1).upper()), int(m.group(2)) - 1
@@ -108,7 +108,7 @@ def jogar(titulo: str, usuario: str) -> str:
         e["status"] = "jogando"
 
     if [l, c] in e["abertas"]:
-        return f"A casa **{casa}** já estava aberta. Escolha outra lá no [meu perfil](https://github.com/thiagocb2504)! 🙂"
+        return f"A casa **{casa}** já estava aberta. Escolha outra lá no [tabuleiro](https://github.com/thiagocb2504/thiagocb2504/tree/main/campo-minado)! 🙂"
 
     e["jogadas"] = ([{"usuario": usuario, "casa": casa,
                       "quando": datetime.now(timezone.utc).isoformat(timespec="seconds")}] + e["jogadas"])[:5]
@@ -117,7 +117,7 @@ def jogar(titulo: str, usuario: str) -> str:
         e["status"], e["explosao"] = "perdeu", [l, c]
         e["placar"]["derrotas"] += 1
         resposta = (f"💥 **Boom!** Tinha uma mina em **{casa}**. A partida #{e['partida']} acabou.\n\n"
-                    "Quer revanche? Clique em qualquer casa no [meu perfil](https://github.com/thiagocb2504) "
+                    "Quer revanche? Clique em qualquer casa no [tabuleiro](https://github.com/thiagocb2504/thiagocb2504/tree/main/campo-minado) "
                     "para começar outra.")
     else:
         abrir(e, l, c)
@@ -125,11 +125,11 @@ def jogar(titulo: str, usuario: str) -> str:
             e["status"] = "ganhou"
             e["placar"]["vitorias"] += 1
             resposta = (f"🏆 **Você venceu a partida #{e['partida']}!** A jogada em **{casa}** abriu a última casa livre.\n\n"
-                        "Veja o tabuleiro completo no [meu perfil](https://github.com/thiagocb2504).")
+                        "Veja como ficou no [tabuleiro](https://github.com/thiagocb2504/thiagocb2504/tree/main/campo-minado).")
         else:
             faltam = LINHAS * COLUNAS - MINAS - len(e["abertas"])
             resposta = (f"✅ Você abriu **{casa}**. Ainda faltam {faltam} casas livres.\n\n"
-                        "O tabuleiro já foi atualizado no [meu perfil](https://github.com/thiagocb2504). "
+                        "Sua jogada já está no [tabuleiro](https://github.com/thiagocb2504/thiagocb2504/tree/main/campo-minado). "
                         "Pode fazer a próxima jogada!")
 
     salvar(e)
@@ -140,7 +140,7 @@ def jogar(titulo: str, usuario: str) -> str:
 def link_jogada(l: int, c: int) -> str:
     titulo = quote(f"campo-minado|abrir|{nome_casa(l, c)}")
     corpo = quote("Só clicar em **Create** (ou *Submit new issue*). Em uns 30 segundos o tabuleiro "
-                  "do meu perfil se atualiza sozinho e eu respondo aqui. Não precisa escrever nada!")
+                  "se atualiza sozinho e eu respondo aqui. Não precisa escrever nada!")
     return f"https://github.com/{REPO}/issues/new?title={titulo}&body={corpo}"
 
 
